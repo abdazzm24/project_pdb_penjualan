@@ -1,0 +1,66 @@
+2025-11-25 07:24:33 | Unknown column 'iddetail_pengadaan' in 'field list'
+2025-11-25 07:24:33 | Tidak ada detail yang berhasil disimpan
+2025-11-25 08:36:06 | Column 'stock' cannot be null
+2025-11-25 08:36:06 | Tidak ada detail yang berhasil disimpan
+2025-11-25 08:51:37 | Column 'stock' cannot be null
+2025-11-25 08:51:37 | Tidak ada detail yang berhasil disimpan
+2025-11-25 08:58:40 | insertDetailPenerimaan: Column 'stock' cannot be null
+2025-11-25 08:58:40 | Tidak ada detail yang berhasil disimpan
+2025-11-25 08:58:48 | insertDetailPenerimaan: Column 'stock' cannot be null
+2025-11-25 08:58:48 | Tidak ada detail yang berhasil disimpan
+2025-11-25 09:15:07 | insertDetailPenerimaan EX: Column 'stock' cannot be null
+2025-11-25 09:15:07 | Detail insert failed: Column 'stock' cannot be null
+2025-11-25 09:15:07 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Column 'stock' cannot be null
+2025-11-25 10:32:57 | insertDetailPenerimaan EX: Column 'stock' cannot be null
+2025-11-25 10:32:57 | Detail insert failed: Column 'stock' cannot be null
+2025-11-25 10:32:57 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Column 'stock' cannot be null
+2025-11-25 10:47:36 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:47:36 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:47:36 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:48:04 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:48:04 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:48:04 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:48:07 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:48:07 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 10:48:07 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:01:28 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:01:28 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:01:28 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:02:08 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:02:08 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:02:08 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:02:08 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:02:08 | Semua detail gagal: iddetail_pengadaan=1, jumlah=3 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4 || iddetail_pengadaan=2, jumlah=3 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:03:36 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:03:36 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:03:36 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:03:36 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:03:36 | Semua detail gagal: iddetail_pengadaan=1, jumlah=3 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4 || iddetail_pengadaan=2, jumlah=3 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:03:47 | Semua detail gagal: 
+2025-11-25 11:15:17 | insertDetailPenerimaan EX: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:15:17 | Detail insert failed: Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 11:15:17 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Incorrect number of arguments for PROCEDURE project_pbd.sp_tambah_detail_penerimaan_baru; expected 5, got 4
+2025-11-25 13:16:20 | insertDetailPenerimaan EX: Column 'stock' cannot be null
+2025-11-25 13:16:20 | Detail insert failed: Column 'stock' cannot be null
+2025-11-25 13:16:20 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Column 'stock' cannot be null
+2025-11-25 13:20:12 | insertDetailPenerimaan EX: Column 'stock' cannot be null
+2025-11-25 13:20:12 | Detail insert failed: Column 'stock' cannot be null
+2025-11-25 13:20:12 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Column 'stock' cannot be null
+2025-11-25 13:25:16 | insertDetailPenerimaan EX: Column 'stock' cannot be null
+2025-11-25 13:25:16 | Detail insert failed: Column 'stock' cannot be null
+2025-11-25 13:25:16 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Column 'stock' cannot be null
+2025-11-25 13:30:44 | insertDetailPenerimaan EX: Column 'stock' cannot be null
+2025-11-25 13:30:44 | Detail insert failed: Column 'stock' cannot be null
+2025-11-25 13:30:44 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Column 'stock' cannot be null
+2025-11-25 13:34:47 | insertDetailPenerimaan EX: PROCEDURE project_pbd.sp_update_status_pengadaan does not exist
+2025-11-25 13:34:47 | Detail insert failed: PROCEDURE project_pbd.sp_update_status_pengadaan does not exist
+2025-11-25 13:34:47 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> PROCEDURE project_pbd.sp_update_status_pengadaan does not exist
+2025-11-25 13:40:52 | insertDetailPenerimaan EX: PROCEDURE project_pbd.sp_update_status_pengadaan_baru does not exist
+2025-11-25 13:40:52 | Detail insert failed: PROCEDURE project_pbd.sp_update_status_pengadaan_baru does not exist
+2025-11-25 13:40:52 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> PROCEDURE project_pbd.sp_update_status_pengadaan_baru does not exist
+2025-11-25 13:43:38 | insertDetailPenerimaan EX: Unknown column 'pr.subtotal_nilai' in 'field list'
+2025-11-25 13:43:38 | Detail insert failed: Unknown column 'pr.subtotal_nilai' in 'field list'
+2025-11-25 13:43:38 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Unknown column 'pr.subtotal_nilai' in 'field list'
+2025-11-25 13:55:26 | insertDetailPenerimaan EX: Unknown column 'pr.subtotal_nilai' in 'field list'
+2025-11-25 13:55:26 | Detail insert failed: Unknown column 'pr.subtotal_nilai' in 'field list'
+2025-11-25 13:55:26 | Semua detail gagal: iddetail_pengadaan=1, jumlah=10 -> Unknown column 'pr.subtotal_nilai' in 'field list'

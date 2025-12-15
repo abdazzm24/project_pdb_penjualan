@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.login-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.bg-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(90%);
+  z-index: -1;
+}
+
+.text-overlay {
+  position: absolute;
+  left: 80px;
+  bottom: 70px;
+  color: #A8BCA1;
+  max-width: 480px;
+}
+
+.text-overlay h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 10px;
+  color: #3B5D3A;
+}
+
+.text-overlay p {
+  font-size: 17px;
+  color: #3B5D3A;
+  line-height: 1.3;
+}
+
+.login-box {
+  width: 30%;
+  height: 65vh;
+  background-color: #ffffff;
+  padding: 80px 60px;
+  border-radius: 20px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: -8px 0 25px rgba(0, 0, 0, 0.1);
+  margin-right: 25px;
+}
+
+.login-box h2 {
+  color: #0a1a2f;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.login-box p {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.login-box label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  display: block;
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"],
+.login-box input[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f9fafb;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+
+.login-box input[type="text"]:focus,
+.login-box input[type="password"]:focus {
+  border-color: #6b9080;
+  box-shadow: 0 0 5px rgba(107, 144, 128, 0.5);
+}
+
+.login-box input[type="submit"] {
+  background-color: #3a5a40;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+.login-box input[type="submit"]:hover {
+  background: #2d6a4f;
+  transform: scale(1.03);
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 10px;
+}

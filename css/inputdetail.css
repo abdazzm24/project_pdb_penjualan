@@ -1,0 +1,143 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  width: 700px;
+  padding: 25px 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #334EAC;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #111827;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.btn,
+.btn-secondary,
+.btn-danger {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Tambah barang */
+.btn-secondary {
+  background: none;
+  color: #334EAC;
+  font-size: 14px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  text-decoration: underline;
+}
+
+/* Tombol hapus */
+.btn-danger {
+  background: none;
+  color: #e11d48;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Box detail barang */
+.detail-box {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f9fafb;
+  border: 1px dashed #d1d5db;
+  border-radius: 8px;
+}
+
+/* Setiap baris barang */
+.barang-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+
+/* Container besar bawah */
+.bottom-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 10px;
+}
+
+/* Bagian kiri: tombol kembali */
+.back-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  background: #d6d6d6;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #334EAC;
+  font-weight: 600;
+}
+
+/* Bagian kanan: total + tombol submit */
+.right-box {
+  display: flex;
+  flex-direction: column;  /* urutan vertikal */
+  align-items: flex-end;   /* rata kanan */
+  gap: 12px;
+}
+
+/* Total Harga */
+.total {
+  font-size: 18px;
+  font-weight: 700;
+  color: #334EAC;
+}
+
+/* Tombol biru besar */
+.submit-btn {
+  padding: 12px 24px;
+  background: #3266d6;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #d9d9d9;
+  color: #2a57b5;
+}

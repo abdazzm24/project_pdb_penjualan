@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("../img/bg-login.jpg") no-repeat center center fixed;
+  background-size: cover;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  color: #334EAC;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.login-box h3 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #334EAC; /* hijau toska gelap */
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.login-box input[type="text"],
+.login-box input[type="email"],
+.login-box input[type="password"],
+.login-box input[type="number"] {
+  background: #ebebeb;
+  color: #334EAC;
+}
+
+.login-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #ebebeb;
+  color: #334EAC;
+  box-sizing: border-box;
+  appearance: none; /* hilangkan default arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' fill='%23334EAC' viewBox='0 0 20 20'><path d='M5.25 7.5L10 12.25L14.75 7.5H5.25Z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px;
+}
+
+.login-box input[type="submit"] {
+  background: #334EAC;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box input[type="submit"]:hover {
+  background: linear-gradient(90deg, #c1c1c1, #e4e4e4);
+  color: #334EAC;
+  transform: scale(1.05);
+}
+
+.error {
+  color: #ef4444;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.back-link {
+  margin-top: 15px;
+}
+
+.back-link a {
+  text-decoration: underline;
+  font-weight: bold;
+  color: #000000;
+}
+
+.back-link a:hover {
+  color: #334EAC;
+}

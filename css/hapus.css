@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("../img/bg-login.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  color: #334EAC;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.login-box h3 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #334EAC;
+}
+
+.login-box p {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Tombol sejajar */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* Tombol Yakin (Merah) */
+.btn-red {
+  background-color: #FF4141;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-red:hover {
+  background-color: white;
+  color: #FF4141;
+  box-shadow: 0 0 10px rgba(255, 65, 65, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-green {
+  background-color: #334EAC;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  border-radius: 10px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-green:hover {
+  background-color: white;
+  color: #334EAC;
+  box-shadow: 0 0 10px rgba(51, 78, 172, 0.5);
+  transform: translateY(-2px);
+}

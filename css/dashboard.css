@@ -1,0 +1,203 @@
+/* ============================= */
+/* DASHBOARD STYLE (disamakan dengan tabel.css) */
+/* ============================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #b9f6ca, #ffffff);
+  color: #333;
+  display: block;
+}
+
+/* ============================= */
+/* LAYOUT CONTAINER */
+/* ============================= */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+.sidebar {
+  width: 240px;
+  background-color: #ffffff; /* putih bersih */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 3px 0 8px rgba(0, 0, 0, 0.1);
+  padding: 5px 0;
+  flex-shrink: 0;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+/* Logo Sidebar */
+.logo {
+  text-align: center;
+  font-weight: 300;
+  color: #3B5D3A;
+  font-size: 18px;
+  margin-bottom: 0px;
+}
+
+/* Navigasi Utama */
+nav {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 0px;
+}
+
+.sidebar ul li {
+  padding: 6px 20px;
+  margin: 2px 18px;
+  cursor: pointer;
+  font-size: 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.sidebar ul li:hover {
+  background-color: #e8f3e9;
+  color: #4C7B52;
+}
+
+.sidebar ul li:hover a {
+  color: #4C7B52;
+}
+
+.sidebar ul li.active {
+  background-color: #3B5D3A;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 20px;
+  margin: 3px 18px;
+}
+
+.sidebar ul li.active a {
+  color: white;
+}
+
+/* Logout */
+.logout {
+  margin: 4px 20px;
+}
+
+.logout a {
+  display: block;
+  text-decoration: none;
+  color: #3B5D3A;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.logout a:hover {
+  background-color: #e8f3e9;
+  color: #4C7B52;
+}
+
+/* ============================= */
+/* MAIN CONTENT */
+/* ============================= */
+main {
+  flex: 1;
+  margin-left: 240px; /* disamakan dengan lebar sidebar */
+  padding: 40px;
+  overflow: visible;
+  background: transparent;
+}
+
+/* Header Section */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 95%;
+  max-width: 1200px;
+  margin-bottom: 5px;
+}
+
+.header h1 {
+  font-size: 25px;
+  color: #ffffff;
+  font-weight: 900;
+  -webkit-text-stroke: 0.2px #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================= */
+/* WELCOME BOX (Dashboard Content) */
+/* ============================= */
+.welcome-box {
+  background-color: #ffffff;
+  color: #111827;
+  padding: 50px 80px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.welcome-box h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #3B5D3A;
+  font-weight: 700;
+}
+
+.welcome-box h2 {
+  font-size: 16px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+
+  .welcome-box {
+    padding: 30px 40px;
+  }
+
+  .welcome-box h1 {
+    font-size: 26px;
+  }
+}
